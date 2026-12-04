@@ -1,8 +1,13 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.maroh_resen_eng.twa",
-        "sha256_cert_fingerprints": ["56:2D:0E:98:DF:8D:C8:5B:B3:43:6F:CB:49:FD:8E:24:0E:11:2E:C0:E2:CF:5F:0F:60:7A:90:4E:05:C7:36:62"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.maroh_resen_eng.twa",
+      "sha256_cert_fingerprints": [
+        "77:8B:59:92:DE:F4:BE:B6:D5:86:32:EA:58:B6:BB:8D:DA:5A:CB:69:ED:19:44:D4:5D:B1:C4:A2:D2:18:AA:91",
+        "56:2D:0E:98:DF:8D:C8:5B:B3:43:6F:CB:49:FD:8E:24:0E:11:2E:C0:E2:CF:5F:0F:60:7A:90:4E:05:C7:36:62"
+      ]
+    }
+  }
+]
